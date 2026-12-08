@@ -1,6 +1,6 @@
 cask "aitokenusage" do
-  version "0.1.1"
-  sha256 "c28c9bb1f6eb67eecdcd0a96723d5aacd6a14b6a6e9f027225149fa6a453be2b"
+  version "0.1.2"
+  sha256 "ce4d1cbb33bd3ce0ea27bddc09a34f64333cd9fa70504c96e4758f7ba08ce2f6"
 
   url "https://github.com/jcoulaud/aitokenusage/releases/download/v#{version}/AITokenUsage-#{version}.dmg"
   name "AI Token Usage"
